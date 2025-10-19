@@ -6,7 +6,6 @@ A feature-rich file downloader with multi-threaded downloading, progress trackin
 ## Features
 
 - ✅ Multi-threaded concurrent downloads
-- ✅ Resume support for interrupted downloads
 - ✅ Real-time progress display
 - ✅ Download history management
 - ✅ Pause/Resume downloads
