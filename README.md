@@ -1,4 +1,4 @@
-# File Downloader
+# simple download mcp
 
 A feature-rich file downloader with multi-threaded downloading, progress tracking, download history management，and MCP server support
 
